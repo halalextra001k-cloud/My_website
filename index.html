@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will You Be My Valentine? 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Animated gradient background -->
+    <div class="gradient-bg"></div>
+
+    <!-- Floating hearts -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music control button -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+        🔊
+    </button>
+
+    <div class="question-container">
+        <div class="question-card">
+            <h1>Will You Be My Valentine?</h1>
+            <img src="images/cat-heart.png" alt="Cute cat with rose" class="cat-image">
+            <div class="heart-icon">💖</div>
+
+            <div class="buttons-container" id="buttonsContainer">
+                <button class="btn btn-yes" onclick="acceptValentine()">Yes! 💕</button>
+                <button class="btn btn-no" id="noButton" onmouseover="moveButton()" ontouchstart="moveButton(event)">No
+                    😢</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/hearts.js"></script>
+    <script src="js/question.js"></script>
+    <script src="js/music.js"></script>
+</body>
+
+</html>

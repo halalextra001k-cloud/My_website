@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Animated gradient background -->
+    <div class="gradient-bg"></div>
+
+    <!-- Floating hearts -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="audio/background.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music control button -->
+    <button id="musicToggle" class="music-toggle" aria-label="Toggle music">
+        🔊
+    </button>
+
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>Happy Valentine's Day ❤️</h1>
+            <p>To the most amazing person in my life</p>
+        </header>
+
+        <!-- Main card with message -->
+        <div class="card">
+            <div class="message">
+                <p>My Lovely Princess,</p>
+                <br>
+                <p>
+                    Every moment with you feels like a beautiful dream I never want to wake up from.
+                    You're not just my life partner, you're my baby, my princess,my love
+                    and the person who makes every day brighter just by existing.
+                </p>
+                <br>
+                <p>
+                    <strong>I love you more than words can express! 💕</strong>
+                </p>
+            </div>
+        </div>
+
+        <!-- Reasons why I love you - Carousel -->
+        <div class="card reasons">
+            <h2>Why I Love You ✨</h2>
+
+            <div class="carousel-container">
+                <div class="reason-carousel" id="reasonCarousel">
+                    <!-- Card 1 -->
+                    <div class="reason-card active" data-index="0">
+                        <div class="reason-heading">
+                            <span>💖</span>
+                            <strong>Your Beautiful Smile</strong>
+                        </div>
+                        <img src="images/smile.png" alt="Your Beautiful Smile" class="reason-image">
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="reason-card" data-index="1">
+                        <div class="reason-heading">
+                            <span>🌟</span>
+                            <strong>Your Kind Heart</strong>
+                        </div>
+                        <img src="images/heart.png" alt="Your Kind Heart" class="reason-image">
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="reason-card" data-index="2">
+                        <div class="reason-heading">
+                            <span>✨</span>
+                            <strong>Your Laugh</strong>
+                        </div>
+                        <img src="images/laugh.png" alt="Your Laugh" class="reason-image">
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="reason-card" data-index="3">
+                        <div class="reason-heading">
+                            <span>💫</span>
+                            <strong>How You Get Me</strong>
+                        </div>
+                        <img src="images/understand.png" alt="How You Get Me" class="reason-image">
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="reason-card" data-index="4">
+                        <div class="reason-heading">
+                            <span>🎀</span>
+                            <strong>Everything About You</strong>
+                        </div>
+                        <img src="images/everything.png" alt="Everything About You" class="reason-image">
+                    </div>
+                </div>
+
+                <!-- Navigation dots -->
+                <div class="carousel-dots" id="carouselDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                </div>
+
+                <!-- Tap instruction -->
+                <p class="tap-hint">Tap to see more reasons 👉</p>
+            </div>
+        </div>
+
+        <!-- Interactive button -->
+        <div class="button-container">
+            <button class="love-button" onclick="showLove()">Click for a Special Message 💝</button>
+        </div>
+
+        <!-- Photo gallery carousel -->
+        <div class="card">
+            <h2 style="font-family: 'Playfair Display', serif; color: #fff; text-align: center; margin-bottom: 30px;">
+                Our Beautiful Moments 📸
+            </h2>
+
+            <div class="carousel-container">
+                <div class="memory-carousel" id="memoryCarousel">
+                    <!-- Memory 1 -->
+                    <div class="memory-card active" data-index="0">
+                        <img src="images/memory1.jpg" alt="Cooking together" class="memory-image">
+                    </div>
+
+                    <!-- Memory 2 -->
+                    <div class="memory-card" data-index="1">
+                        <img src="images/memory2.jpg" alt="Under the stars" class="memory-image">
+                    </div>
+
+                    <!-- Memory 3 -->
+                    <div class="memory-card" data-index="2">
+                        <img src="images/memory3.jpg" alt="Romantic evening" class="memory-image">
+                    </div>
+
+                    <!-- Memory 4 -->
+                    <div class="memory-card" data-index="3">
+                        <img src="images/memory4.jpg" alt="Together on train" class="memory-image">
+                    </div>
+
+                    <!-- Memory 5 -->
+                    <div class="memory-card" data-index="4">
+                        <img src="images/memory5.jpg" alt="Cozy moments" class="memory-image">
+                    </div>
+                </div>
+
+                <!-- Navigation dots -->
+                <div class="carousel-dots" id="memoryDots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                    <span class="dot" data-index="3"></span>
+                    <span class="dot" data-index="4"></span>
+                </div>
+
+                <!-- Tap instruction -->
+                <p class="tap-hint">Tap to see more memories 👉</p>
+            </div>
+
+            <p style="text-align: center; color: #ffe6f0; margin-top: 20px; font-style: italic;">
+                Every moment with you becomes a cherished memory 💕
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>
+                Thank you for being you, for loving me, and for making my life infinitely better.
+                Here's to many more Valentine's Days together! 🥂
+            </p>
+            <p class="signature">Forever Yours 💗</p>
+
+            <!-- Replay button -->
+            <div class="replay-container">
+                <a href="index.html" class="replay-button">
+                    💕 Relive The Magic 💕
+                </a>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Modal for special message -->
+    <div class="modal" id="loveModal">
+        <div class="modal-content">
+            <h2>💝 Special Message 💝</h2>
+            <p>
+                You are my today and all of my tomorrows.
+                I fall in love with you more and more every single day.
+                Thank you for being in my life, today and always!
+            </p>
+            <p style="font-size: 2rem;">💖✨🌹💕🎀</p>
+            <button class="close-modal" onclick="closeModal()">Close with a Kiss 💋</button>
+        </div>
+    </div>
+
+    <script src="js/hearts.js"></script>
+    <script src="js/valentine.js"></script>
+    <script src="js/music.js"></script>
+</body>
+
+</html>
